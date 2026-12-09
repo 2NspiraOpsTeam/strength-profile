@@ -1,0 +1,10 @@
+{
+  "sourceRevision": "5e19c02eedca3d5ed07f4d019bfff48f3ede9c31",
+  "questionCount": 24,
+  "sectionCount": 4,
+  "scaleDescriptions": 5,
+  "dimensionIdsAndQuestionOrderPreserved": true,
+  "scaleValuesAndLabelsPreserved": true,
+  "scoringParityCases": 1006,
+  "limitations": "Scoring-function parity only. Does not establish psychometric equivalence, fix known tie/fallback/readiness defects, or test UI/mobile rendering."
+}
